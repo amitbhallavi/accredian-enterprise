@@ -6,11 +6,11 @@ A responsive landing page clone of [enterprise.accredian.com](https://enterprise
 
 ## Live Demo
 
-[View Live Site](YOUR_VERCEL_URL_HERE)
+[View Live Site](https://accredian-next-gen.vercel.app/)
 
 ## GitHub Repository
 
-[View Source Code](YOUR_GITHUB_URL_HERE)
+[View Source Code](https://github.com/amitbhallavi/accredian-enterprise)
 
 ---
 
